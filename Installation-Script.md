@@ -1,6 +1,6 @@
-This is the [installation script](https://pastebin.com/7yk054AG) for all dependencies of this repository, which I prepared for convenient installation on a clean Ubuntu 16.04, Cuda 9.2 with Conda. 
+This is the [installation script](https://pastebin.com/7yk054AG) for all dependencies of this repository for a convenientinstallation on a clean Ubuntu 16.04, Cuda 9.2 with Conda. 
 
-Credit goes to [https://github.com/seva100](https://github.com/seva100).
+**Credit goes to [seva100](https://github.com/seva100). Many thanks!**
 
 #### Installation instructions:
 1. Download the repository and recreate additional files, as described on the repository home page
